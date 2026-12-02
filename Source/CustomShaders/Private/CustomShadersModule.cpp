@@ -19,3 +19,4 @@ void FCustomShaders::ShutdownModule()
 {
 	ResetAllShaderSourceDirectoryMappings();
 }
+	
